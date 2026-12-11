@@ -63,6 +63,7 @@
     }
 
     .case-block.energyprotein { border-top: 5px solid var(--accent-purple); }
+    .case-block.chainpilot { border-top: 5px solid var(--accent-purple); }
     .case-block.mfenergy { border-top: 5px solid var(--accent-green); }
 
     .case-header-meta {
@@ -97,6 +98,7 @@
       content: ""; display: inline-block; width: 4px; height: 16px; border-radius: 2px;
     }
     .energyprotein .section-h3::before { background-color: var(--accent-purple); }
+    .chainpilot .section-h3::before { background-color: var(--accent-purple); }
     .mfenergy .section-h3::before { background-color: var(--accent-green); }
 
     .grid-cards {
@@ -177,7 +179,19 @@
       background: rgba(15, 23, 42, 0.7); color: var(--text-primary);
     }
     .energyprotein .btn-action:hover { border-color: var(--accent-purple); color: var(--accent-purple-light); }
+    .chainpilot .btn-action:hover { border-color: var(--accent-purple); color: var(--accent-purple-light); }
     .mfenergy .btn-action:hover { border-color: var(--accent-green); color: var(--accent-green-light); }
+
+    .table-wrap { width: 100%; overflow-x: auto; margin: 1rem 0 1.5rem; }
+    .case-note { color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; margin-top: 0.75rem; }
+    .chainpilot .conclusion-table th { width: 22%; }
+    .chainpilot .conclusion-table td, .chainpilot .conclusion-table th { min-width: 125px; }
+    @media (max-width: 600px) {
+      .case-block { padding: 1.25rem; }
+      .case-title { font-size: 1.45rem; }
+      .conclusion-table { font-size: 0.8rem; }
+      .conclusion-table th, .conclusion-table td { padding: 0.7rem; }
+    }
 
     footer { text-align: center; padding: 2rem 0; color: var(--text-secondary); font-size: 0.85rem; border-top: 1px solid var(--card-border); margin-top: 3rem; }
   </style>
@@ -200,8 +214,181 @@
 
     <h1 class="page-title">Études de Cas & Business Analytics</h1>
     <p class="page-subtitle">
-      Analyses stratégiques approfondies, modélisations S&OP, gestion des capacités et tableaux de bord décisionnels.
+      Études de cas appliquées en Supply Chain : planification de la demande, gestion des stocks, coordination opérationnelle et analyse de données.
     </p>
+
+
+    <!-- CAS 3 : CHAINPILOT -->
+    <article id="chainpilot" class="case-block chainpilot">
+      <div class="case-header-meta">
+        <span class="tag tag-purple">Supply Chain Operations & Digitalisation</span>
+        <span class="case-date">Décembre 2026 · Cas pratique simulé</span>
+      </div>
+
+      <h2 class="case-title">ChainPilot : Pilotage opérationnel d'une PME de distribution</h2>
+      <p class="case-subtitle">
+        Mise en situation autour de ChainPilot : structurer le suivi des commandes, des stocks et des expéditions, puis prendre des décisions face à des contraintes de réapprovisionnement et à des incidents transport.
+      </p>
+
+      <hr class="divider">
+
+      <h3 class="section-h3">Contexte & Problématique Métier</h3>
+      <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 0.85rem;">
+        Noël & Déco Distribution est une PME sénégalaise fictive qui importe et distribue des articles de décoration pour les fêtes de fin d'année. À l'approche de la période de Noël, l'entreprise doit gérer huit commandes clients destinées à plusieurs villes du Sénégal.
+      </p>
+      <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.25rem;">
+        Avant l'arrivée de la nouvelle responsable Supply Chain, les informations étaient dispersées entre plusieurs fichiers Excel et échanges WhatsApp. L'enjeu est de centraliser les données utiles au pilotage quotidien, de rendre visibles les risques et de faciliter la coordination des actions.
+      </p>
+
+      <div class="grid-cards grid-cards-3">
+        <div class="inner-card">
+          <div class="inner-card-title">Visibilité opérationnelle</div>
+          <div class="inner-card-desc">Centraliser les commandes, les niveaux de stock, les mouvements et les expéditions dans un même environnement de suivi.</div>
+        </div>
+        <div class="inner-card">
+          <div class="inner-card-title">Anticipation des risques</div>
+          <div class="inner-card-desc">Repérer les besoins de réapprovisionnement et les écarts susceptibles de compromettre les engagements clients.</div>
+        </div>
+        <div class="inner-card">
+          <div class="inner-card-title">Coordination & traçabilité</div>
+          <div class="inner-card-desc">Documenter les incidents, comparer les options de transport et conserver l'historique des décisions prises.</div>
+        </div>
+      </div>
+
+
+      <h3 class="section-h3">Commandes clients à traiter</h3>
+      <div class="table-wrap">
+        <table class="conclusion-table">
+          <thead><tr><th>Client</th><th>Produit</th><th>Quantité</th><th>Destination</th><th>Échéance client</th></tr></thead>
+          <tbody>
+            <tr><td>Maison Kër Noël</td><td>Coffret cadeau</td><td>80</td><td>Dakar</td><td>17 décembre</td></tr>
+            <tr><td>Cadeaux & Traditions</td><td>Guirlande LED</td><td>120</td><td>Dakar</td><td>18 décembre</td></tr>
+            <tr><td>Marché Central de Thiès</td><td>Boules de Noël</td><td>150</td><td>Thiès</td><td>16 décembre</td></tr>
+            <tr><td>Déco Plus Sénégal</td><td>Sapin artificiel</td><td>35</td><td>Mbour</td><td>18 décembre</td></tr>
+            <tr><td>Les Fêtes de Saint-Louis</td><td>Papier cadeau</td><td>250</td><td>Saint-Louis</td><td>17 décembre</td></tr>
+            <tr><td>Kaolack Distribution</td><td>Kit décoration de table</td><td>70</td><td>Kaolack</td><td>18 décembre</td></tr>
+            <tr><td>Touba Maison & Déco</td><td>Coffret cadeau</td><td>100</td><td>Touba</td><td>18 décembre</td></tr>
+            <tr><td>Ziguinchor Cadeaux</td><td>Guirlande LED</td><td>100</td><td>Ziguinchor</td><td>17 décembre</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="section-h3">1. Analyse des commandes et des stocks</h3>
+      <p style="color: var(--text-secondary); font-size: 0.92rem;">
+        Le rapprochement entre les quantités commandées et le stock initial fait ressortir trois références dont le stock ne permet pas de couvrir toute la demande : les coffrets cadeaux, les guirlandes LED et les kits de décoration de table.
+      </p>
+      <div class="table-wrap">
+        <table class="conclusion-table">
+          <thead><tr><th>Produit</th><th>Stock initial</th><th>Demande totale</th><th>Écart avant réappro.</th><th>Seuil d'alerte</th></tr></thead>
+          <tbody>
+            <tr><td>Coffrets cadeaux</td><td>140</td><td>180</td><td>-40</td><td>30</td></tr>
+            <tr><td>Guirlandes LED</td><td>180</td><td>220</td><td>-40</td><td>30</td></tr>
+            <tr><td>Sapins artificiels</td><td>50</td><td>35</td><td>+15</td><td>10</td></tr>
+            <tr><td>Boules de Noël</td><td>220</td><td>150</td><td>+70</td><td>40</td></tr>
+            <tr><td>Papier cadeau</td><td>400</td><td>250</td><td>+150</td><td>50</td></tr>
+            <tr><td>Kits décoration de table</td><td>55</td><td>70</td><td>-15</td><td>15</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="case-note">
+        L'écart correspond au stock initial moins la demande totale. Les produits dont le stock restant est inférieur ou égal au seuil d'alerte nécessitent également une attention particulière, même lorsque la demande peut être couverte.
+      </p>
+
+      <h3 class="section-h3">2. Décisions de réapprovisionnement</h3>
+      <p style="color: var(--text-secondary); font-size: 0.92rem;">
+        Les quantités proposées tiennent compte du besoin à couvrir, du niveau de stock souhaité après traitement des commandes et des disponibilités annoncées par les fournisseurs.
+      </p>
+      <div class="table-wrap">
+        <table class="conclusion-table">
+          <thead><tr><th>Produit</th><th>Quantité à commander</th><th>Disponibilité fournisseur</th><th>MOQ</th><th>Délai annoncé</th><th>Décision / point de vigilance</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Coffrets cadeaux</td><td>80</td><td>100</td><td>50</td><td>5 jours</td>
+              <td>Couvrir le déficit de 40 unités et conserver 40 unités après les commandes, soit 10 au-dessus du seuil d'alerte.</td>
+            </tr>
+            <tr>
+              <td>Guirlandes LED</td><td>60</td><td>60</td><td>50</td><td>7 jours</td>
+              <td>Commander toute la quantité disponible. Le stock projeté après les commandes reste à 20 unités, sous le seuil de 30 : rechercher une source complémentaire.</td>
+            </tr>
+            <tr>
+              <td>Kits décoration de table</td><td>30</td><td>100</td><td>20</td><td>4 jours</td>
+              <td>Couvrir le besoin de 15 unités et conserver 15 unités, soit le seuil d'alerte.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="case-note">
+        Les délais fournisseurs sont ceux communiqués dans le scénario. La disponibilité des guirlandes ne suffit pas à reconstituer un niveau de stock supérieur au seuil d'alerte : le réapprovisionnement de 60 unités résout le déficit immédiat, mais pas le risque de stock bas.
+      </p>
+
+      <h3 class="section-h3">3. Gestion des expéditions et des incidents transport</h3>
+      <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1rem;">
+        Deux incidents successifs mettent à l'épreuve le suivi des expéditions. Pour chaque situation, l'analyse porte sur la localisation du colis, la fiabilité de la nouvelle date annoncée, les possibilités de récupération et les solutions de remplacement.
+      </p>
+      <div class="grid-cards">
+        <div class="inner-card">
+          <div class="inner-card-title">Incident 1 — Ziguinchor · 10 décembre</div>
+          <div class="inner-card-desc">
+            TR003 signale un retard et ne garantit plus la date initialement prévue du 13 décembre. Le colis est en transit ; le transporteur estime désormais une livraison le 16 décembre, sans garantie. TR004 peut récupérer le colis le 11 décembre et annonce un délai de 72 heures.
+            <br><br><strong>Décision :</strong> transférer l'expédition à TR004. La livraison estimée au 14 décembre limite le décalage par rapport à la première estimation et conserve une marge avant l'échéance client du 17 décembre.
+          </div>
+        </div>
+        <div class="inner-card">
+          <div class="inner-card-title">Incident 2 — Saint-Louis · 12 décembre</div>
+          <div class="inner-card-desc">
+            TR002 signale un ralentissement lié à un problème technique du véhicule. Le colis se trouve au dépôt intermédiaire de Thiès et peut être récupéré à partir du 13 décembre. La nouvelle estimation de TR002 est le 16 décembre, sans garantie. TR004 ne peut intervenir qu'à partir du 15 décembre et annonce 24 heures de transit vers Saint-Louis.
+            <br><br><strong>Décision :</strong> transférer l'expédition à TR004, avec une livraison estimée au 16 décembre, compatible avec l'échéance client du 17 décembre et l'objectif interne fixé à J-1.
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-h3">4. Synthèse des décisions opérationnelles</h3>
+      <div class="table-wrap">
+        <table class="conclusion-table">
+          <thead><tr><th>Situation</th><th>Risque identifié</th><th>Action retenue</th><th>Suivi dans ChainPilot</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Déficit de stock</td>
+              <td>Impossible de servir toutes les commandes avec le stock initial.</td>
+              <td>Définir les quantités de réapprovisionnement selon le besoin et les disponibilités fournisseurs.</td>
+              <td>Mettre à jour les entrées de stock prévues et suivre les niveaux par rapport aux seuils.</td>
+            </tr>
+            <tr>
+              <td>Retard Ziguinchor</td>
+              <td>TR003 ne garantit pas le respect de la date interne cible.</td>
+              <td>Réaffecter le colis à TR004 pour une livraison estimée au 14 décembre.</td>
+              <td>Actualiser le transporteur et la date prévisionnelle ; conserver l'incident et son historique.</td>
+            </tr>
+            <tr>
+              <td>Retard Saint-Louis</td>
+              <td>TR002 annonce une date incertaine et un problème véhicule.</td>
+              <td>Organiser la récupération puis le transfert à TR004 ; livraison estimée au 16 décembre.</td>
+              <td>Enregistrer l'incident, la nouvelle affectation et la date prévisionnelle.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="section-h3">Apport de ChainPilot & Limites du Cas</h3>
+      <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 0.85rem;">
+        Dans ce scénario, ChainPilot sert de point central de suivi : il facilite la lecture des stocks, la traçabilité des expéditions, l'identification des écarts et la conservation des incidents et des décisions. Cette visibilité permet à la responsable Supply Chain de prioriser les actions et de coordonner les échanges avec les fournisseurs, les transporteurs et l'équipe commerciale.
+      </p>
+      <p style="color: var(--text-secondary); font-size: 0.92rem;">
+        Les arbitrages restent toutefois humains : l'outil ne négocie pas avec les fournisseurs, ne choisit pas automatiquement un transporteur et ne communique pas directement avec les clients. Les dates de livraison présentées sont prévisionnelles ; la date de réception réelle n'est renseignée qu'après confirmation de la livraison. Il s'agit d'un cas pratique simulé, construit pour illustrer l'utilisation opérationnelle de l'écosystème ChainPilot.
+      </p>
+
+      <div class="btn-group-action">
+        <a href="https://docs.google.com/spreadsheets/d/12i99mjhOv_8QpjhaZyiOgucJppRdunUl/edit?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-action">
+          Voir le Supply Command Center →
+        </a>
+        <a href="https://docs.google.com/spreadsheets/d/1Zf0H0b1RaVkCfsnM14OYSmExc-VM0xc2cLm_57k_OLw/edit?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-action">
+          Voir l'Order & Invoice Tracker →
+        </a>
+        <a href="ChainPilot_Noel_PME_2026.xlsx" class="btn-action" download>
+          Consulter le fichier Excel du cas pratique →
+        </a>
+      </div>
+    </article>
 
     <!-- CAS 1 : ENERGY PROTEIN -->
     <article id="energy-protein" class="case-block energyprotein">
@@ -260,7 +447,7 @@
           </tr>
           <tr>
             <td><strong>Forecast M+3 : scénario retenu</strong></td>
-            <td>Dans la même lancée que pour le M+1, produire progressivement plus de saveur Fraise tout en gardant la production des autres constantes permet de familiariser le public avec celle ci et la ramener à une quantité de production au fur et à mesure plus proche des autres.</td>
+            <td>Dans la même lancée que pour le M+1, produire progressivement plus de saveur Fraise tout en gardant la production des autres constantes permet de familiariser le public avec celle ci et la ramener à une quantité de production au fur et à mesure plus proche des autres saveurs.</td>
           </tr>
           <tr>
             <td><strong>Saveur prioritaire</strong></td>
@@ -286,8 +473,8 @@
       </table>
 
       <div class="btn-group-action">
-        <a href="https://docs.google.com/spreadsheets/d/1XRPMZhYwh_OWv2Wl7cLgYCDfMV_YHlrj7BzQUHLKDps/edit?tab=t.0" target="_blank" class="btn-action">
-          Consulter le Modèle Excel & Exercice Complet (Google Sheets) &rarr;
+        <a href="Demand Planning Energy Protein.xlsx" class="btn-action" download>
+          Télécharger le Modèle Excel & Exercice Complet (.xlsx) &rarr;
         </a>
       </div>
     </article>
